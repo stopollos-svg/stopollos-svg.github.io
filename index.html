@@ -3,44 +3,91 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Developer information, advertising transparency, and the Ocoro privacy policy.">
-  <title>Developer Website | Amapati Technologies</title>
-  <style>
-    :root { color-scheme: light; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #172033; background: #f5f7fb; }
-    body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 24px; box-sizing: border-box; }
-    main { width: min(100%, 760px); box-sizing: border-box; padding: 40px; background: #fff; border: 1px solid #e5e9f2; border-radius: 18px; box-shadow: 0 16px 48px rgb(23 32 51 / 8%); }
-    .label { color: #52627d; font-size: .8rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
-    h1 { margin: 12px 0; font-size: clamp(2rem, 7vw, 3rem); letter-spacing: -.04em; }
-    h2 { margin: 0 0 8px; font-size: 1.65rem; letter-spacing: -.02em; }
-    h3 { margin: 0 0 20px; color: #52627d; font-size: 1rem; font-weight: 600; }
-    p { color: #52627d; line-height: 1.7; }
-    a { color: #2459d3; font-weight: 650; }
-    .developer { margin: 10px 0 24px; }
-    .file { display: inline-block; margin-top: 12px; padding: 12px 16px; border: 1px solid #d6e0f5; border-radius: 10px; text-decoration: none; }
-    .privacy { margin-top: 40px; padding-top: 32px; border-top: 1px solid #e5e9f2; }
-    .privacy p { margin: 18px 0; }
-    .privacy strong { color: #263650; }
-    code { padding: 2px 5px; background: #f1f4f9; border-radius: 4px; font-size: .9em; overflow-wrap: anywhere; }
-    @media (max-width: 480px) { main { padding: 28px 22px; } }
-  </style>
+  <meta name="description" content="Amapati Technologies — developer information, Ocoro privacy policy, and advertising transparency.">
+  <title>Amapati Technologies | Ocoro</title>
+  <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
-  <main>
-    <div class="label">Developer website</div>
-    <h1>Advertising transparency</h1>
-    <p class="developer"><strong>Amapati Technologies</strong> · <a href="https://play.google.com/store/apps/developer?id=Amapati+Technologies">View our apps on Google Play</a></p>
-    <p>This website provides the app-ads.txt record used to identify authorized digital sellers for our apps.</p>
-    <a class="file" href="/app-ads.txt">View app-ads.txt</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/" aria-label="Amapati Technologies home"><span class="brand-mark" aria-hidden="true">A</span><span class="brand-name">Amapati Technologies</span></a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#ocoro">Ocoro</a>
+        <a href="#privacy">Privacy</a>
+        <a href="/app-ads.txt">app-ads.txt</a>
+        <a href="https://play.google.com/store/apps/developer?id=Amapati+Technologies">Google Play</a>
+      </nav>
+    </div>
+  </header>
 
-    <section class="privacy" aria-labelledby="privacy-heading">
-      <h2 id="privacy-heading">Privacy policy</h2>
-      <h3>Ocoro — Omweso &amp; Coro Board Game (com.ocoro.omweso.mancala.boardgame)</h3>
-      <p><strong>Offline-first &amp; local data.</strong> Game state—including board positions, settings, audio preferences, and local match records—stays on your device and is not uploaded to developer servers.</p>
-      <p><strong>No personal information required.</strong> You do not need to provide your name, home address, contacts, SMS or call logs, precise GPS location, or payment card details to play.</p>
-      <p><strong>Advertising (Google AdMob).</strong> Ad-supported and rewarded modes use Google AdMob, which may process your IP address (for approximate region and fraud prevention), app set ID, and ad interaction telemetry. Where permitted for non-child audiences, AdMob may also process the Android Advertising ID (AAID). The authorized seller record, <code>google.com, pub-2596010858935461, DIRECT, f08c47fec0942fa0</code>, is disclosed for transparency and verified via <a href="/app-ads.txt">app-ads.txt</a>.</p>
-      <p><strong>Diagnostics &amp; security.</strong> Minimal crash and WebView logs may be used to improve stability. Network traffic uses HTTPS/TLS, and WebView components reject invalid SSL certificates.</p>
-      <p><strong>Families &amp; user controls.</strong> Child or mixed-audience setups follow COPPA, GDPR child provisions, and Google Play Families rules, including disabling personalized ads where required. You can delete local data by clearing app storage or uninstalling. Manage ad preferences through Android privacy settings or consent prompts (UMP).</p>
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <p class="eyebrow">Amapati Technologies · Android games</p>
+        <h1>Meet Ocoro, a classic board game experience.</h1>
+        <p class="hero-copy">Ocoro — Omweso &amp; Coro Board Game brings traditional board play to Android. Learn how the app handles privacy and advertising, or find it on Google Play.</p>
+        <div class="actions">
+          <a class="button" href="https://play.google.com/store/apps/developer?id=Amapati+Technologies">Explore on Google Play</a>
+          <a class="button secondary" href="#privacy">Read the privacy policy</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="ocoro">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">The app</p>
+          <h2>Ocoro — Omweso &amp; Coro Board Game</h2>
+          <p>Find the app on Google Play using its official listing. Package: <code>com.ocoro.omweso.mancala.boardgame</code>.</p>
+        </div>
+        <div class="grid">
+          <article class="card">
+            <span class="card-mark" aria-hidden="true">01</span>
+            <h3>Local game data</h3>
+            <p>Board positions, settings, audio preferences, and local match records stay on your device.</p>
+          </article>
+          <article class="card">
+            <span class="card-mark" aria-hidden="true">02</span>
+            <h3>Privacy information</h3>
+            <p>Read what data may be processed by advertising services and how to manage your preferences.</p>
+            <p><a href="/privacy.html">Open the full privacy policy</a></p>
+          </article>
+          <article class="card">
+            <span class="card-mark" aria-hidden="true">03</span>
+            <h3>Ad transparency</h3>
+            <p>Authorized digital sellers are listed in the standard app-ads.txt file.</p>
+            <p><a href="/app-ads.txt">View app-ads.txt</a></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="policy-section" id="privacy" aria-labelledby="privacy-heading">
+      <div class="wrap">
+        <article class="policy-card prose">
+          <p class="eyebrow">Privacy</p>
+          <h2 id="privacy-heading">Privacy policy</h2>
+          <h3>Ocoro — Omweso &amp; Coro Board Game (com.ocoro.omweso.mancala.boardgame)</h3>
+          <p><strong>Offline-first &amp; local data.</strong> Game state—including board positions, settings, audio preferences, and local match records—stays on your device and is not uploaded to developer servers.</p>
+          <p><strong>No personal information required.</strong> You do not need to provide your name, home address, contacts, SMS or call logs, precise GPS location, or payment card details to play.</p>
+          <p><strong>Advertising (Google AdMob).</strong> Ad-supported and rewarded modes use Google AdMob, which may process your IP address (for approximate region and fraud prevention), app set ID, and ad interaction telemetry. Where permitted for non-child audiences, AdMob may also process the Android Advertising ID (AAID). The authorized seller record, <code>google.com, pub-2596010858935461, DIRECT, f08c47fec0942fa0</code>, is disclosed for transparency and verified via <a href="/app-ads.txt">app-ads.txt</a>.</p>
+          <p><strong>Diagnostics &amp; security.</strong> Minimal crash and WebView logs may be used to improve stability. Network traffic uses HTTPS/TLS, and WebView components reject invalid SSL certificates.</p>
+          <p><strong>Families &amp; user controls.</strong> Child or mixed-audience setups follow COPPA, GDPR child provisions, and Google Play Families rules, including disabling personalized ads where required. You can delete local data by clearing app storage or uninstalling. Manage ad preferences through Android privacy settings or consent prompts (UMP).</p>
+          <p><a href="/privacy.html">View the standalone privacy policy</a></p>
+        </article>
+      </div>
     </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© Amapati Technologies</p>
+      <div class="footer-links">
+        <a href="https://play.google.com/store/apps/developer?id=Amapati+Technologies">Google Play</a>
+        <a href="/privacy.html">Privacy policy</a>
+        <a href="/app-ads.txt">app-ads.txt</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
